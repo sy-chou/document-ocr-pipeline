@@ -216,3 +216,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+.venv/
+__pycache__/
+.DS_Store
+data/01_raw_images/*
+!data/01_raw_images/.keep
+data/02_raw_ocr_txt/*
+!data/02_raw_ocr_txt/.keep
+data/03_proofread_txt/*
+!data/03_proofread_txt/.keep
+results/*
+!results/.keep
